@@ -1,0 +1,11 @@
+Model Information:
+* title:	Dark Knight Armored
+* source:	https://sketchfab.com/3d-models/dark-knight-armored-d2fdfc47969e4f988c03a72ae569c5ab
+* author:	Gaming Assets (https://sketchfab.com/free3dmodels)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Dark Knight Armored" (https://sketchfab.com/3d-models/dark-knight-armored-d2fdfc47969e4f988c03a72ae569c5ab) by Gaming Assets (https://sketchfab.com/free3dmodels) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
